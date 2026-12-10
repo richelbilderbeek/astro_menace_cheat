@@ -11,7 +11,7 @@ See [the README](https://github.com/richelbilderbeek/astro_menace_cheat#readme) 
 
 ## Screenshots
 
-![AstroMenace, cheated](pics/astro_menace_cheated.png)
+![AstroMenace, cheated](screenshots/GameAstroMenaceCheated.png)
 
 ## Links
 
